@@ -1,0 +1,7 @@
+id = "one-light-vitesse"
+name = "One Light Vitesse"
+version = "0.1.0"
+schema_version = 1
+authors = ["akodkod"]
+description = "One Light’s interface with Vitesse syntax and bracket colors."
+repository = "https://github.com/akodkod/zed-one-light-vitesse"
